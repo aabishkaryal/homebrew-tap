@@ -7,7 +7,7 @@ cask "livepaper" do
   desc "Loop video wallpapers on your Mac desktop"
   homepage "https://github.com/aabishkaryal/homebrew-tap"
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "LivePaper.app"
 end
