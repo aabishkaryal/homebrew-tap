@@ -1,6 +1,6 @@
 cask "livepaper" do
-  version "1.1.0"
-  sha256 "81593aecf8a801f36b3aa66fb720f919b147378b6bc049f39ee11825961d50ab"
+  version "1.1.1"
+  sha256 "6231630e0baa94f76b482fe0efec97bb7411f185ed9fe9766530832592e05a55"
 
   url "https://github.com/aabishkaryal/homebrew-tap/releases/download/v#{version}/LivePaper.dmg"
   name "LivePaper"
